@@ -11,4 +11,4 @@ Recipe:
 
 CraftStation:
 
-Cosmic Anvil[![](https://s3.bmp.ovh/imgs/2024/11/19/492c1927f2637ed9.png)](https://calamitymod.wiki.gg/wiki/Cosmic_Anvil)
+[Cosmic Anvil](https://calamitymod.wiki.gg/wiki/Cosmic_Anvil)[![](https://s3.bmp.ovh/imgs/2024/11/19/492c1927f2637ed9.png)](https://calamitymod.wiki.gg/wiki/Cosmic_Anvil)
