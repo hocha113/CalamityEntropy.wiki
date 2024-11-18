@@ -3,4 +3,4 @@
 
 Auric Boulder is a boulder that can bounce away players who come into contact with it.
 
-When it's breaked, it will roll and bounce.It will cause 400 damage。
+When it's breaked, it will roll and bounce.It will cause 400 damage.
