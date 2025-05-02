@@ -11,7 +11,7 @@ Dictionary<string, object>是一个可以包含书签信息和效果的字典
 | 名称                     | 类型                 | 必填 | 描述                              
 |------------------------|--------------------|----|---------------------------------|
 | ItemType               | int                | 是  | 设为书签物品的ID  |
-| Texture                | Asset<Texture2D>   | 是  | UI中的书签贴图，通常是16x26   |
+| Texture                | Asset<Texture2D>   | 是  | UI中的书签贴图，通常大小为16x26   |
 | EffectName             | string             | 否  | 书签射弹效果名，你可以自定义一个效果        |
 | ModifyStat_Damage      | Func<float, float> | 否  | 调整射弹伤害倍率，初始为1，传入当前的倍率，需返回调整后的值    |   
 | ModifyStat_Knockback   | Func<float, float> | 否  | 同上，但调整击退倍率            |
