@@ -2,7 +2,10 @@
 
 ·RegisterBookMark
 你可以使用CalamityEntropy的Call方法标注一个物品为书签：
-Call("RegisterBookMark", Dictionary<string, object>)
+```csharp
+Call("RegisterBookMark", objects)
+```
+objects是一个Dictionary<string, object>
 Dictionary<string, object>是一个可以包含书签信息和效果的字典
 
 | 名称                     | 类型                 | 必填 | 描述                              
@@ -35,4 +38,8 @@ Dictionary<string, object>是一个可以包含书签信息和效果的字典
 | OnHitNPC | Action<Projectile, NPC, int> | 否 | 带有此效果的射弹击中NPC后执行一次，参数1为此射弹，参数2为击中的目标，参数3为实际造成的伤害 |
 | ModifyHitNPC | Action<Projectile, NPC, NPC.HitModifiers> | 否 | 和ModProjectile的ModifyHitNPC效果一致， 参数1为此射弹 |
 
-另外，你可以用Call("IsBookMark", Item)来检查Item是否为一个书签
+另外，你可以用
+```csharp
+Call("IsBookMark", item)
+```
+来检查Item是否为一个书签
