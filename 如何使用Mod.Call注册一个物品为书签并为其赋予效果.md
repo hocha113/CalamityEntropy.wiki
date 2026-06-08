@@ -17,7 +17,7 @@ Call("RegisterBookMark", Dictionary<string, object> objects)
 | 参数名称                  | 类型                 | 必填 | 详细说明                                                                 |
 |--------------------------|----------------------|------|--------------------------------------------------------------------------|
 | **ItemType**             | `int`                | ✔️   | 要设为书签的物品ID                                                      |
-| **Texture**              | `Asset<Texture2D>`   | ✔️   | UI中显示的书签贴图(推荐尺寸16x26)                                       |
+| **Texture**              | `Asset<Texture2D>`   | ✔️   | UI中显示的书签贴图                                                      |
 | EffectName               | `string`             | ❌   | 自定义书签射弹效果名称                                                  |
 | ModifyStat_Damage        | `Func<float, float>` | ❌   | 调整射弹伤害倍率(输入当前值，返回修改后值，默认1.0)                      |
 | ModifyStat_Knockback     | `Func<float, float>` | ❌   | 调整击退力倍率                                                          |
