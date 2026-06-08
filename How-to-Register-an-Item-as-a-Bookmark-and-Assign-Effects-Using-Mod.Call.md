@@ -18,7 +18,7 @@ The `Dictionary<string, object>` contains bookmark information and effects:
 | Parameter Name         | Type                 | Required | Description                              
 |-----------------------|----------------------|----------|---------------------------------|
 | ItemType              | int                  | Yes      | The ID of the item to be registered as a bookmark |
-| Texture               | Asset<Texture2D>     | Yes      | The bookmark's UI texture (typically 16x26) |
+| Texture               | Asset<Texture2D>     | Yes      | The bookmark's UI texture |
 | EffectName            | string               | No       | Custom name for the projectile effect (optional) |
 | ModifyStat_Damage     | Func<float, float>   | No       | Adjusts projectile damage multiplier (input current value, return modified value). Default 1. |
 | ModifyStat_Knockback  | Func<float, float>   | No       | Adjusts knockback multiplier (same as above) |
